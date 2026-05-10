@@ -1,0 +1,5 @@
+# Eon Menu — Authorized Admin IDs
+# One ID per line. Lines starting with # are comments.
+# Add Photon/PlayFab user IDs here to grant Admin tab access.
+
+1DAA24DE4289162A
